@@ -9,5 +9,5 @@ Der Sensor misst, wie gut deine Haut Strom leitet.
 ## Serieller Monitor
 
 - öffne den Seriellen Monitor
-- stelle die Geschwindigkeit auf 9600 ein
+- stelle die Geschwindigkeit auf 115200 ein
 - dort erscheint der Messwert (Mittelwert aus 10 Messungen)
