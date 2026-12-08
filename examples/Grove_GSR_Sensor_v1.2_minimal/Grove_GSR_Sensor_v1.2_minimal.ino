@@ -1,3 +1,5 @@
+// minimal Beispiel um den Hautleitwert zu messen.
+// für eine Anleitung schaue in die readme.md Datei.
 
 const int GSR=A0;
 int sensorValue=0;
