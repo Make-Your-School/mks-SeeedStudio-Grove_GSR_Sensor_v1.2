@@ -12,4 +12,9 @@ Der Sensor misst, wie gut deine Haut Strom leitet.
 
 - öffne den Seriellen Monitor
 - stelle die Geschwindigkeit auf 115200 ein
-- dort erscheint der Messwert (Mittelwert aus 10 Messungen), z.B. `Hautleitwert: 412`
+- dort erscheint der Messwert (Mittelwert aus 10 Messungen), z.B. `Hautleitwert:412`
+
+## Serieller Plotter
+
+Du kannst die Werte auch als Kurve ansehen: schließe den Seriellen Monitor und öffne in der
+Arduino IDE unter _Werkzeuge_ den _Seriellen Plotter_ (Geschwindigkeit 115200).

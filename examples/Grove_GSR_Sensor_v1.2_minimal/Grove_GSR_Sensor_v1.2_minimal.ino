@@ -29,6 +29,7 @@ void loop() {
     }
     int mittelwert = summe / anzahlMessungen;
 
-    Serial.print("Hautleitwert: ");
+    // Name:Wert, mit Komma getrennt - so versteht es auch der Serielle Plotter
+    Serial.print("Hautleitwert:");
     Serial.println(mittelwert);
 }
