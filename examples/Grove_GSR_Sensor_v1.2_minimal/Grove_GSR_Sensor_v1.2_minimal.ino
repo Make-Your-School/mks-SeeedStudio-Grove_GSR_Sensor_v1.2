@@ -11,7 +11,8 @@ void setup(){
 
 void loop(){
   long sum=0;
-  for(int i=0;i<10;i++)           //Average the 10 measurements to remove the glitch
+  //Average the 10 measurements to remove the glitch
+  for(int i=0;i<10;i++)
       {
       sensorValue=analogRead(GSR);
       sum += sensorValue;
