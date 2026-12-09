@@ -1,5 +1,6 @@
 // minimal Beispiel um den Hautleitwert zu messen.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_GSR_Sensor_v1.2
 
 // Pin, an dem der GSR Sensor angeschlossen ist
 const int sensorPin = A0;
