@@ -16,7 +16,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_GSR_Sensor_v1.2_minimal.ino");
+    Serial.println("Hautleitwertsensor-minimal.ino");
 }
 
 void loop() {
